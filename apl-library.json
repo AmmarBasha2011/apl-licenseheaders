@@ -1,20 +1,20 @@
 {
-  "name": "licenseheaders",
-  "package": "licenseheaders",
-  "version": "1.0.0",
-  "title": "مكتبة licenseheaders — مكتبة licenseheaders للغة APL للغة APL",
-  "description": "مكتبة licenseheaders للغة APL. كلمات عربية للغة APL تلف حزمة licenseheaders.",
-  "entry": "licenseheaders_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "licenseheaders"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "licenseheaders"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-licenseheaders"
+ "name": "licenseheaders",
+ "package": "licenseheaders",
+ "version": "1.0.0",
+ "title": "مكتبة licenseheaders للغة APL",
+ "description": "مكتبة licenseheaders للغة APL. كلمات عربية للغة APL تلف حزمة licenseheaders.",
+ "entry": "licenseheaders_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "licenseheaders"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "licenseheaders"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-licenseheaders"
 }
