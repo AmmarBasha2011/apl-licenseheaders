@@ -3,7 +3,7 @@
  "package": "licenseheaders",
  "version": "1.0.0",
  "title": "مكتبة licenseheaders للغة APL",
- "description": "مكتبة licenseheaders للغة APL. كلمات عربية للغة APL تلف حزمة licenseheaders.",
+ "description": "إضافة ترويسات الترخيص إلى الملفات بأسماء عربية: القوالب والكتابة فيها.",
  "entry": "licenseheaders_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
