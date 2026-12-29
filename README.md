@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة licenseheaders للغة APL
 
 مكتبة licenseheaders للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `licenseheaders`.
